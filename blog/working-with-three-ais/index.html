@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>혼자 홈페이지를 만드는데 AI는 셋이나 쓴다 · hwtheowl</title><meta name="description" content="ChatGPT와 기획하고, Claude Code로 구현하고, Codex에게 검토를 맡겼다. 세 가지 AI를 함께 사용하면서 알게 된 것들과 그 사이에서 내가 맡게 된 역할에 관한 이야기."><link rel="canonical" href="https://hwtheowl.github.io/blog/working-with-three-ais/"><meta property="og:url" content="https://hwtheowl.github.io/blog/working-with-three-ais/"><meta property="og:type" content="article"><meta property="og:site_name" content="hwtheowl"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="혼자 홈페이지를 만드는데 AI는 셋이나 쓴다 · hwtheowl"><meta property="og:description" content="ChatGPT와 기획하고, Claude Code로 구현하고, Codex에게 검토를 맡겼다. 세 가지 AI를 함께 사용하면서 알게 된 것들과 그 사이에서 내가 맡게 된 역할에 관한 이야기."><meta property="og:image" content="https://hwtheowl.github.io/brand/a-home.png"><meta property="og:image:alt" content="hwtheowl — 재밌어 보이면 일단 만들어 봅니다. 돋보기로 벌레를 관찰하는 부엉이"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://hwtheowl.github.io/brand/a-home.png"><meta name="twitter:image:alt" content="hwtheowl — 재밌어 보이면 일단 만들어 봅니다. 돋보기로 벌레를 관찰하는 부엉이"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><script>// Inlined in <head> so the theme is set before the first paint.
+(() => {
+  const root = document.documentElement;
+  let saved = null;
+  try {
+    saved = localStorage.getItem('theme');
+  } catch {
+    // Storage can be blocked; fall back to the OS setting.
+  }
+  root.dataset.theme =
+    saved === 'light' || saved === 'dark'
+      ? saved
+      : matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light';
+  root.classList.add('js');
+})();
+</script><style>.post-meta[data-astro-cid-vk7tuqbn]{align-items:baseline;gap:0 var(--space-3);color:var(--color-muted);font-size:var(--text-sm);flex-wrap:wrap;display:flex}a[data-astro-cid-vk7tuqbn]{min-width:1.5rem;padding-block:.15rem}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.Jz6AlOw5.css"><style>.prose{margin-top:var(--space-8);line-height:1.85}.prose h2{margin:2.5em 0 .75em}.prose h3{font-size:var(--text-lg);margin:2em 0 .5em}.prose p,.prose ul,.prose ol,.prose blockquote,.prose pre,.prose table{margin:0 0 1.25em}.prose blockquote>:last-child{margin-bottom:0}.prose li{margin-block:.35em}.prose blockquote{border-left:4px solid var(--color-accent);color:var(--color-muted);padding:.1em 0 .1em 1em}.prose img{border:1px solid var(--color-rule);border-radius:6px;max-width:100%;height:auto;margin-inline:auto;display:block}.prose table{border-collapse:collapse;width:fit-content;max-width:100%;font-size:var(--text-base);overflow-wrap:normal;display:block;overflow-x:auto}.prose th,.prose td{padding:var(--space-2) var(--space-3);border:1px solid var(--color-rule);text-align:left;vertical-align:top}.prose th{background:var(--color-surface)}.prose code{font-family:ui-monospace,Cascadia Code,Consolas,D2Coding,monospace;font-size:.9em}.prose :not(pre)>code{border:1px solid var(--color-rule);background:var(--color-surface);border-radius:4px;padding:.1em .35em}.prose pre{padding:var(--space-4);border:1px solid var(--color-rule);word-break:normal;overflow-wrap:normal;border-radius:6px;line-height:1.6;overflow-x:auto}:root[data-theme=dark] .astro-code,:root[data-theme=dark] .astro-code span{color:var(--shiki-dark)!important;background-color:var(--shiki-dark-bg)!important}@media (prefers-color-scheme:dark){:root:not([data-theme]) .astro-code,:root:not([data-theme]) .astro-code span{color:var(--shiki-dark)!important;background-color:var(--shiki-dark-bg)!important}}.post-illustration[data-astro-cid-ymihodss]{width:100%;margin-bottom:var(--space-6)}.post[data-astro-cid-ymihodss]{max-width:44rem;margin-inline:auto}h1[data-astro-cid-ymihodss]{margin-bottom:var(--space-3);text-wrap:balance;font-size:clamp(1.75rem,1.3rem + 2vw,2.5rem)}.summary[data-astro-cid-ymihodss]{margin:0 0 var(--space-3);font-size:var(--text-lg)}header[data-astro-cid-ymihodss]{padding-bottom:var(--space-6);border-bottom:1px solid var(--color-rule)}aside[data-astro-cid-ymihodss]{margin-top:var(--space-16);padding-top:var(--space-4);border-top:2px solid var(--color-accent)}aside[data-astro-cid-ymihodss] h2[data-astro-cid-ymihodss]{font-size:var(--text-lg)}aside[data-astro-cid-ymihodss] ul[data-astro-cid-ymihodss]{padding-left:1.2rem}aside[data-astro-cid-ymihodss] li[data-astro-cid-ymihodss]{padding-block:var(--space-2)}
+</style></head><body><a class="skip-link" href="#main">본문으로 건너뛰기</a><header class="site-header"><div class="container bar"><a class="logo" href="/"><span class="visually-hidden">hwtheowl 홈</span></a><!-- One toggle per layout keeps the tab order equal to the visual order. --><button type="button" class="icon-button theme-toggle on-narrow" data-theme-toggle><span class="visually-hidden" data-theme-label>테마 전환</span><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"></path></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.500 10.5Z"></path></svg></button><button type="button" class="icon-button menu-button" aria-expanded="false" aria-controls="site-nav"><span class="visually-hidden">메뉴</span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M3.500 6.500h17M3.500 12h17M3.500 17.500h17"></path><path class="cross" d="M5.500 5.500l13 13M18.500 5.500l-13 13"></path></svg></button><nav id="site-nav" class="site-nav" aria-label="주 메뉴"><ul><li><a href="/blog/" aria-current="true">Blog</a></li><li><a href="/projects/">Projects</a></li><li><a href="/lab/">Lab</a></li><li><a href="/about/">About</a></li></ul></nav><button type="button" class="icon-button theme-toggle on-wide" data-theme-toggle><span class="visually-hidden" data-theme-label>테마 전환</span><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"></path></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.500 10.5Z"></path></svg></button></div></header><main id="main" class="page container" tabindex="-1"><div class="post" data-astro-cid-ymihodss><p data-astro-cid-ymihodss><a href="/blog/" data-astro-cid-ymihodss>← 글 목록</a></p><!-- Only this element is indexed for search. --><article data-pagefind-body data-astro-cid-ymihodss><header data-astro-cid-ymihodss><h1 data-astro-cid-ymihodss>혼자 홈페이지를 만드는데 AI는 셋이나 쓴다</h1><p class="summary" data-astro-cid-ymihodss>ChatGPT와 기획하고, Claude Code로 구현하고, Codex에게 검토를 맡겼다. 세 가지 AI를 함께 사용하면서 알게 된 것들과 그 사이에서 내가 맡게 된 역할에 관한 이야기.</p><div class="post-meta" data-astro-cid-vk7tuqbn><span data-pagefind-ignore data-astro-cid-vk7tuqbn><time datetime="2026-12-25" data-astro-cid-vk7tuqbn>2026.12.25</time></span> <a href="/blog/category/%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D/" data-astro-cid-vk7tuqbn>개발 기록</a> <a href="/blog/tag/AI/" data-astro-cid-vk7tuqbn>#AI</a> <a href="/blog/tag/ChatGPT/" data-astro-cid-vk7tuqbn>#ChatGPT</a> <a href="/blog/tag/Codex/" data-astro-cid-vk7tuqbn>#Codex</a> <a href="/blog/tag/Claude%20Code/" data-astro-cid-vk7tuqbn>#Claude Code</a> </div></header><div class="prose" data-astro-cid-ymihodss><p>개인 홈페이지를 만들면서 내가 가장 많이 열어 놓은 프로그램은 ChatGPT, Claude Code, 그리고 Codex였다.</p>
+<p>혼자 만드는 작은 개인 홈페이지에 AI를 세 개씩이나 사용할 필요가 있을까?</p>
+<p>사실 처음부터 세 가지를 함께 사용할 계획이 있었던 건 아니다. 하나씩 사용하기 시작했고, 각자에게 일을 맡기다 보니 어느새 이런 방식이 꽤 익숙해졌다.</p>
+<h2 id="이왕-구독한-거-제대로-써-보자">이왕 구독한 거, 제대로 써 보자</h2>
+<p>원래 ChatGPT는 일상에서도 자주 사용하고 있었다. 궁금한 걸 물어보기도 하고, 생각을 정리하거나 무언가를 계획할 때도 도움을 받았다.</p>
+<p>그러다 AI를 활용해서 직접 무언가를 만들어 보고 싶다는 생각이 들었다.</p>
+<p><a href="/blog/first-github-deployment/">이전 글</a>에서도 이야기했지만, 개인적으로 사용하고 싶은 앱이나 서비스를 직접 만드는 사람들을 주변에서 어렵지 않게 볼 수 있었다. 나도 한번 해 보고 싶었다.</p>
+<p>그 과정에서 Claude Code에 관심을 갖게 됐다. 관련 영상과 강의를 찾아보다가 직접 구독까지 했다.</p>
+<p>솔직히 이왕 돈을 내고 사용하는 거라면 최대한 활용해 보고 싶었다.</p>
+<p>이미 사용하고 있던 ChatGPT에 Codex도 있었고, 새롭게 구독한 Claude Code까지 생겼으니 이것저것 시도해 볼 수 있는 환경은 충분했다.</p>
+<p>다만 세 가지 AI를 그때그때 마음 가는 대로 사용하다 보면 나중에는 어디서 무슨 작업을 했는지조차 관리하기 어려울 것 같았다.</p>
+<p>그래서 일단 역할부터 나눠 보기로 했다.</p>
+<h2 id="각자-잘하는-일을-맡겨-보기로-했다">각자 잘하는 일을 맡겨 보기로 했다</h2>
+<p>당시 주변에서 자주 들었던 이야기가 있었다.</p>
+<p>코딩은 Claude Code가 잘하고, 이미지 생성은 ChatGPT가 잘한다는 이야기였다.</p>
+<p>나 역시 직접 사용해 본 경험이 충분하지 않았기 때문에 처음에는 주변의 평가를 많이 참고했다.</p>
+<p>ChatGPT와 가볍게 기획하고, Codex에는 디자인 관련 작업을, Claude Code에는 실제 개발을 맡기는 식이었다.</p>
+<p>그런데 막상 여러 프로젝트를 진행하다 보니 처음 생각했던 역할과 조금씩 달라지기 시작했다.</p>
+<p><img alt="부엉이가 전구, 코드, 돋보기가 그려진 업무 보드를 가리키고 있다" loading="lazy" decoding="async" sizes="(min-width: 1774px) 1774px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="1774" height="887" src="/_astro/pm.CNQ4zo_t_1BzeAn.webp" srcset="/_astro/pm.CNQ4zo_t_Z1wuuFb.webp 640w, /_astro/pm.CNQ4zo_t_ZvxABU.webp 750w, /_astro/pm.CNQ4zo_t_ZPFNO8.webp 828w, /_astro/pm.CNQ4zo_t_Z1S3fFq.webp 1080w, /_astro/pm.CNQ4zo_t_Z2k1ihP.webp 1280w, /_astro/pm.CNQ4zo_t_Z271H1a.webp 1668w, /_astro/pm.CNQ4zo_t_1BzeAn.webp 1774w"></p>
+<p>이번 홈페이지 프로젝트에서는 대략 다음과 같이 역할이 나뉘었다.</p>
+<table>
+<thead>
+<tr>
+<th>AI</th>
+<th>주로 맡긴 역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>전체적인 방향 설정, 기획, 아이디어 논의</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>실제 기능 구현, 테스트, 오류 수정</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>설계 검토, 코드 리뷰, 디자인 검토, QA</td>
+</tr>
+</tbody>
+</table>
+<p>물론 프로젝트마다 조금씩 다르다. 브랜드 캐릭터를 제작하고 관리하는 프로젝트에서는 Codex의 역할이 훨씬 크다.</p>
+<p>사용하면서 개인적인 선호도 생겼다.</p>
+<p>Claude Code는 프로젝트별로 작업을 구분하고 진행 상황을 파악하기가 편했다. 반면 Codex는 인터페이스가 변경되면서 개인적으로 불편하게 느껴지는 부분이 늘었고, 사용량에 대한 부담도 커졌다.</p>
+<p>그런 이유로 실제 개발은 점점 Claude Code에 맡기는 비중이 높아졌다.</p>
+<p>그렇다고 Codex를 사용하지 않게 된 건 아니다. 오히려 개발이 끝난 뒤에는 꽤 자주 찾게 됐다.</p>
+<h2 id="같은-작업을-보고도-의견이-다르다">같은 작업을 보고도 의견이 다르다</h2>
+<p>여러 AI를 함께 사용하면서 가장 흥미로웠던 부분이다.</p>
+<p>같은 내용을 보여 주고 의견을 물어봐도 생각보다 답변이 일치하지 않는 경우가 많았다.</p>
+<p>한쪽에서는 충분히 잘 구현됐다고 판단한 부분을 다른 쪽에서는 개선할 필요가 있다고 이야기하기도 했다. 반대로 한쪽에서 반드시 필요하다고 제안한 작업을 다른 쪽에서는 현재 프로젝트 규모를 고려하면 과하다고 판단하기도 했다.</p>
+<p><img alt="부엉이가 책상에 놓인 문서 세 장을 돋보기로 비교하며 검토하고 있다" loading="lazy" decoding="async" sizes="(min-width: 1774px) 1774px, 100vw" data-astro-image="constrained" data-astro-image-pos="center" width="1774" height="887" src="/_astro/qa.B1MfeTSk_Ml7aY.webp" srcset="/_astro/qa.B1MfeTSk_Z2n9iyj.webp 640w, /_astro/qa.B1MfeTSk_Z1mcov3.webp 750w, /_astro/qa.B1MfeTSk_Z1GkBHg.webp 828w, /_astro/qa.B1MfeTSk_2mTKI7.webp 1080w, /_astro/qa.B1MfeTSk_1UVI6H.webp 1280w, /_astro/qa.B1MfeTSk_28Vjnn.webp 1668w, /_astro/qa.B1MfeTSk_Ml7aY.webp 1774w"></p>
+<p>이번 홈페이지 개발 과정에서도 비슷한 경험이 있었다.</p>
+<p>Claude Code가 구현과 테스트를 마친 뒤 Codex에 검토를 맡겼는데, 아직 공개하지 않을 임시 자료가 특정 조건에서 배포용 파일에 포함될 수 있다는 사실을 발견했다.</p>
+<p>기존 테스트를 모두 통과한 상태였다.</p>
+<p>검토하는 과정에서 서로 확인한 조건이 달랐고, 덕분에 실제 배포 전에 문제를 수정할 수 있었다.</p>
+<p>물론 다른 AI의 검토 결과가 항상 옳은 것은 아니다. 오히려 불필요한 수정이나 복잡한 구조를 제안하는 경우도 있었다.</p>
+<p>그래서 의견이 다를 때는 각각의 판단 근거를 다시 물어보는 편이다.</p>
+<p>왜 그렇게 생각하는지, 실제로 어떤 문제가 발생할 수 있는지, 지금 꼭 해결해야 하는 문제인지.</p>
+<p>그 과정에서 나 역시 처음에는 미처 생각하지 못했던 부분을 이해하게 됐다.</p>
+<p>적어도 지금까지의 경험으로는 여러 AI를 함께 사용하는 방식이 나에게 꽤 잘 맞았다.</p>
+<h2 id="그렇다면-나는-무슨-일을-하고-있을까">그렇다면 나는 무슨 일을 하고 있을까?</h2>
+<p>기획도 AI와 함께하고, 코드는 AI가 작성하고, 테스트와 검토까지 AI가 한다.</p>
+<p>이렇게 적어 놓고 보니 내가 하는 일이 얼마 없어 보이기도 한다.</p>
+<p>그런데 실제로 작업을 하다 보면 결정해야 할 일이 끊임없이 생긴다.</p>
+<p>어떤 기능을 만들 것인지, 어디까지 구현할 것인지, 어떤 디자인을 선택할 것인지. 발견된 문제를 지금 수정해야 하는지, 다음 버전으로 미뤄도 되는지도 판단해야 한다.</p>
+<p>AI가 제안하는 내용을 이해하기 위해 질문하고, 직접 결과물을 사용해 보면서 처음 의도했던 방향과 일치하는지도 확인한다.</p>
+<p>생각해 보면 익숙한 업무들이다.</p>
+<p>나는 지금까지 서비스 기획과 UX/UI 디자인을 경험했고, 현재는 QA 업무를 하고 있다.</p>
+<p>요즘은 직무 간의 경계가 많이 흐려지고 있다고 생각하지만, 굳이 지금 개인 프로젝트에서 맡고 있는 역할을 표현하자면 <strong>PM과 QA에 가장 가까운 것 같다.</strong></p>
+<p>무엇을 만들지 결정하고, 만들어진 결과물을 확인하고, 다음 방향을 정하는 일이다.</p>
+<p>코드를 직접 작성하는 시간은 거의 없지만, 내가 주도해서 무언가를 만들고 있다는 느낌은 분명히 든다.</p>
+<h2 id="앞으로는-또-어떻게-달라질까">앞으로는 또 어떻게 달라질까?</h2>
+<p>지금은 내가 여러 AI에게 역할을 나눠 주고, 각각의 결과물을 확인하면서 프로젝트를 진행하고 있다.</p>
+<p>앞으로는 이런 과정도 상당 부분 자동화되지 않을까 싶다.</p>
+<p>이미 AI가 다른 AI에게 작업을 맡기거나, 여러 에이전트가 하나의 목표를 위해 협업하는 모습을 볼 수 있다. 나 역시 이런 과정에 관심이 생겨 개인적으로 관련 프로젝트를 진행해 보기도 했다.</p>
+<p>그렇다면 지금 내가 하고 있는 역할은 앞으로도 계속 필요할까?</p>
+<p>아직은 잘 모르겠다.</p>
+<p>다만 반년 전의 나를 생각해 보면, 지금처럼 여러 AI를 활용해 개인 홈페이지를 만들고 있을 거라고는 예상하지 못했다.</p>
+<p>또 반년이 지나면 지금과는 전혀 다른 방식으로 무언가를 만들고 있을지도 모르겠다.</p>
+<p>그래서 당분간은 계속 직접 써 보고, 만들어 보고, 그 과정에서 내가 할 수 있는 일들을 찾아보려고 한다.</p>
+<p>요즘은 그게 꽤 재미있으니까.</p>
+</div></article><aside aria-labelledby="related-title" data-astro-cid-ymihodss><h2 id="related-title" data-astro-cid-ymihodss>관련 글</h2><ul data-astro-cid-ymihodss><li data-astro-cid-ymihodss><a href="/blog/first-github-deployment/" data-astro-cid-ymihodss>GitHub를 조회용으로만 사용하던 내가 서비스를 배포하기까지</a></li><li data-astro-cid-ymihodss><a href="/blog/my-own-owl/" data-astro-cid-ymihodss>ChatGPT와 함께 나만의 부엉이 캐릭터 만들기</a></li></ul></aside></div></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="container" data-astro-cid-jo6i4kqk><p data-astro-cid-jo6i4kqk>© 2026 hwtheowl</p></div></footer><script type="module">var e=document.documentElement,t=document.querySelectorAll(`[data-theme-toggle]`),n=matchMedia(`(prefers-color-scheme: dark)`);function r(){try{return localStorage.getItem(`theme`)}catch{return null}}function i(n){e.dataset.theme=n;let r=n===`dark`?`라이트 모드로 전환`:`다크 모드로 전환`;for(let e of t){e.title=r;let t=e.querySelector(`[data-theme-label]`);t&&(t.textContent=r)}}i(e.dataset.theme===`dark`?`dark`:`light`);for(let n of t)n.addEventListener(`click`,()=>{let t=e.dataset.theme===`dark`?`light`:`dark`;i(t);try{localStorage.setItem(`theme`,t)}catch{}});window.addEventListener(`pageshow`,e=>{if(!e.persisted)return;let t=r();(t===`light`||t===`dark`)&&i(t)}),n.addEventListener(`change`,e=>{r()||i(e.matches?`dark`:`light`)});var a=document.querySelector(`.menu-button`),o=document.getElementById(`site-nav`);if(a&&o){let e=()=>a.getAttribute(`aria-expanded`)===`true`,t=e=>{a.setAttribute(`aria-expanded`,String(e)),o.toggleAttribute(`data-open`,e)},n=e=>e instanceof Node&&(o.contains(e)||a.contains(e));a.addEventListener(`click`,()=>t(!e())),document.addEventListener(`keydown`,n=>{n.key===`Escape`&&e()&&(t(!1),a.focus())}),document.addEventListener(`click`,e=>{n(e.target)||t(!1)});for(let e of[a,o])e.addEventListener(`focusout`,e=>{e.relatedTarget&&!n(e.relatedTarget)&&t(!1)});o.addEventListener(`click`,e=>{e.target instanceof Element&&e.target.closest(`a`)&&t(!1)}),matchMedia(`(max-width: 45rem)`).addEventListener(`change`,()=>t(!1))}</script></body></html><script type="module">var e=new ResizeObserver(e=>{for(let{target:t}of e)t.scrollWidth>t.clientWidth?t.setAttribute(`tabindex`,`0`):t.removeAttribute(`tabindex`)});for(let t of document.querySelectorAll(`.prose table`))e.observe(t);</script>
