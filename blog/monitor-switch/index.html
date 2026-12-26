@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>모니터 버튼 누르기 귀찮아서 프로그램을 만들었다 · hwtheowl</title><meta name="description" content="데스크탑과 노트북이 함께 쓰는 모니터 세 대를 한 번에 전환하고 싶었다. 두 대는 생각대로 움직였는데, 나머지 한 대가 좀처럼 데스크탑으로 돌아오지 않았다."><link rel="canonical" href="https://hwtheowl.github.io/blog/monitor-switch/"><meta property="og:url" content="https://hwtheowl.github.io/blog/monitor-switch/"><meta property="og:type" content="article"><meta property="og:site_name" content="hwtheowl"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="모니터 버튼 누르기 귀찮아서 프로그램을 만들었다 · hwtheowl"><meta property="og:description" content="데스크탑과 노트북이 함께 쓰는 모니터 세 대를 한 번에 전환하고 싶었다. 두 대는 생각대로 움직였는데, 나머지 한 대가 좀처럼 데스크탑으로 돌아오지 않았다."><meta property="og:image" content="https://hwtheowl.github.io/brand/a-home.png"><meta property="og:image:alt" content="hwtheowl — 재밌어 보이면 일단 만들어 봅니다. 돋보기로 벌레를 관찰하는 부엉이"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://hwtheowl.github.io/brand/a-home.png"><meta name="twitter:image:alt" content="hwtheowl — 재밌어 보이면 일단 만들어 봅니다. 돋보기로 벌레를 관찰하는 부엉이"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><script>// Inlined in <head> so the theme is set before the first paint.
+(() => {
+  const root = document.documentElement;
+  let saved = null;
+  try {
+    saved = localStorage.getItem('theme');
+  } catch {
+    // Storage can be blocked; fall back to the OS setting.
+  }
+  root.dataset.theme =
+    saved === 'light' || saved === 'dark'
+      ? saved
+      : matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark'
+        : 'light';
+  root.classList.add('js');
+})();
+</script><style>.post-meta[data-astro-cid-vk7tuqbn]{align-items:baseline;gap:0 var(--space-3);color:var(--color-muted);font-size:var(--text-sm);flex-wrap:wrap;display:flex}a[data-astro-cid-vk7tuqbn]{min-width:1.5rem;padding-block:.15rem}
+a[data-astro-cid-bsvrugnk]{align-items:baseline;gap:0 var(--space-3);padding-block:var(--space-2);flex-wrap:wrap;text-decoration:none;display:flex}.title[data-astro-cid-bsvrugnk],.arrow[data-astro-cid-bsvrugnk]{font-size:var(--text-base);color:var(--color-text);font-weight:700}.label[data-astro-cid-bsvrugnk]{font-size:var(--text-sm);flex:none;font-weight:700}a[data-astro-cid-bsvrugnk]:hover .title[data-astro-cid-bsvrugnk]{text-decoration:underline;text-decoration-color:var(--color-accent)}.next[data-astro-cid-bsvrugnk]{margin-top:var(--space-12)}.next[data-astro-cid-bsvrugnk] a[data-astro-cid-bsvrugnk]{text-align:right;justify-content:flex-end}.prose{margin-top:var(--space-8);line-height:1.85}.prose h2{margin:2.5em 0 .75em}.prose h3{font-size:var(--text-lg);margin:2em 0 .5em}.prose p,.prose ul,.prose ol,.prose blockquote,.prose pre,.prose table{margin:0 0 1.25em}.prose blockquote>:last-child{margin-bottom:0}.prose li{margin-block:.35em}.prose blockquote{border-left:4px solid var(--color-accent);color:var(--color-muted);padding:.1em 0 .1em 1em}.prose img{border:1px solid var(--color-rule);border-radius:6px;max-width:100%;height:auto;margin-inline:auto;display:block}.prose table{border-collapse:collapse;width:fit-content;max-width:100%;font-size:var(--text-base);overflow-wrap:normal;display:block;overflow-x:auto}.prose th,.prose td{padding:var(--space-2) var(--space-3);border:1px solid var(--color-rule);text-align:left;vertical-align:top}.prose th{background:var(--color-surface)}.prose code{font-family:ui-monospace,Cascadia Code,Consolas,D2Coding,monospace;font-size:.9em}.prose :not(pre)>code{border:1px solid var(--color-rule);background:var(--color-surface);border-radius:4px;padding:.1em .35em}.prose pre{padding:var(--space-4);border:1px solid var(--color-rule);word-break:normal;overflow-wrap:normal;border-radius:6px;line-height:1.6;overflow-x:auto}:root[data-theme=dark] .astro-code,:root[data-theme=dark] .astro-code span{color:var(--shiki-dark)!important;background-color:var(--shiki-dark-bg)!important}@media (prefers-color-scheme:dark){:root:not([data-theme]) .astro-code,:root:not([data-theme]) .astro-code span{color:var(--shiki-dark)!important;background-color:var(--shiki-dark-bg)!important}}.post-illustration[data-astro-cid-ymihodss]{width:100%;margin-bottom:var(--space-6)}.post[data-astro-cid-ymihodss]{max-width:44rem;margin-inline:auto}h1[data-astro-cid-ymihodss]{margin-bottom:var(--space-3);text-wrap:balance;font-size:clamp(1.75rem,1.3rem + 2vw,2.5rem)}.summary[data-astro-cid-ymihodss]{margin:0 0 var(--space-3);font-size:var(--text-lg)}header[data-astro-cid-ymihodss]{padding-bottom:var(--space-6);border-bottom:1px solid var(--color-rule)}.series[data-astro-cid-ymihodss]{margin-top:var(--space-6)}.series[data-astro-cid-ymihodss] p[data-astro-cid-ymihodss]{font-size:var(--text-lg);margin:0;font-weight:600;line-height:1.5}.part[data-astro-cid-ymihodss]{color:var(--color-link);white-space:nowrap}aside[data-astro-cid-ymihodss]{margin-top:var(--space-16);padding-top:var(--space-4);border-top:2px solid var(--color-accent)}aside[data-astro-cid-ymihodss] h2[data-astro-cid-ymihodss]{font-size:var(--text-lg)}aside[data-astro-cid-ymihodss] ul[data-astro-cid-ymihodss]{padding-left:1.2rem}aside[data-astro-cid-ymihodss] li[data-astro-cid-ymihodss]{padding-block:var(--space-2)}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.Jz6AlOw5.css"></head><body><a class="skip-link" href="#main">본문으로 건너뛰기</a><header class="site-header"><div class="container bar"><a class="logo" href="/"><span class="visually-hidden">hwtheowl 홈</span></a><!-- One toggle per layout keeps the tab order equal to the visual order. --><button type="button" class="icon-button theme-toggle on-narrow" data-theme-toggle><span class="visually-hidden" data-theme-label>테마 전환</span><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"></path></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.500 10.5Z"></path></svg></button><button type="button" class="icon-button menu-button" aria-expanded="false" aria-controls="site-nav"><span class="visually-hidden">메뉴</span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M3.500 6.500h17M3.500 12h17M3.500 17.500h17"></path><path class="cross" d="M5.500 5.500l13 13M18.500 5.500l-13 13"></path></svg></button><nav id="site-nav" class="site-nav" aria-label="주 메뉴"><ul><li><a href="/blog/" aria-current="true">Blog</a></li><li><a href="/projects/">Projects</a></li><li><a href="/lab/">Lab</a></li><li><a href="/about/">About</a></li></ul></nav><button type="button" class="icon-button theme-toggle on-wide" data-theme-toggle><span class="visually-hidden" data-theme-label>테마 전환</span><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"></path></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.500 10.5Z"></path></svg></button></div></header><main id="main" class="page container" tabindex="-1"><div class="post" data-astro-cid-ymihodss><p data-astro-cid-ymihodss><a href="/blog/" data-astro-cid-ymihodss>← 글 목록</a></p><!-- Only this element is indexed for search. --><article data-pagefind-body data-astro-cid-ymihodss><header data-astro-cid-ymihodss><h1 data-astro-cid-ymihodss>모니터 버튼 누르기 귀찮아서 프로그램을 만들었다</h1><p class="summary" data-astro-cid-ymihodss>데스크탑과 노트북이 함께 쓰는 모니터 세 대를 한 번에 전환하고 싶었다. 두 대는 생각대로 움직였는데, 나머지 한 대가 좀처럼 데스크탑으로 돌아오지 않았다.</p><div class="post-meta" data-astro-cid-vk7tuqbn><span data-pagefind-ignore data-astro-cid-vk7tuqbn><time datetime="2026-12-26" data-astro-cid-vk7tuqbn>2026.12.26</time></span> <a href="/blog/category/%EA%B0%9C%EB%B0%9C%20%EA%B8%B0%EB%A1%9D/" data-astro-cid-vk7tuqbn>개발 기록</a> <a href="/blog/tag/MonitorSwitch/" data-astro-cid-vk7tuqbn>#MonitorSwitch</a> <a href="/blog/tag/AI/" data-astro-cid-vk7tuqbn>#AI</a> <a href="/blog/tag/ChatGPT/" data-astro-cid-vk7tuqbn>#ChatGPT</a> <a href="/blog/tag/Claude%20Code/" data-astro-cid-vk7tuqbn>#Claude Code</a> <a href="/blog/tag/DDC-CI/" data-astro-cid-vk7tuqbn>#DDC-CI</a> <a href="/blog/tag/Windows/" data-astro-cid-vk7tuqbn>#Windows</a> </div></header><div class="series" data-astro-cid-ymihodss><p data-astro-cid-ymihodss><span data-pagefind-meta="series" data-astro-cid-ymihodss>맥미니에서 시작된 데스크 셋업 이야기</span> <span data-pagefind-ignore data-astro-cid-ymihodss>· <span class="part" data-pagefind-meta="part" data-astro-cid-ymihodss>2/2</span></span></p><div data-pagefind-ignore="all" data-astro-cid-ymihodss><nav class="series-link previous" aria-label="시리즈 이전 글" data-astro-cid-bsvrugnk><a href="/blog/monitor-switch-desk/" rel="prev" data-astro-cid-bsvrugnk><span class="label" data-astro-cid-bsvrugnk><span class="arrow" aria-hidden="true" data-astro-cid-bsvrugnk>← </span>이전 글</span><span class="title" data-astro-cid-bsvrugnk>맥미니를 사려다가 도킹스테이션을 샀다</span></a></nav></div></div><div class="prose" data-astro-cid-ymihodss><p>내 책상에는 모니터가 세 대 있다. 데스크탑과 노트북에 모두 연결해 놓고 두 컴퓨터가 함께 사용하고 있다.</p>
+<p>지난번에 도킹스테이션을 구입하면서 노트북에 연결하는 케이블은 하나로 줄였다. 그런데 컴퓨터를 바꿔 쓸 때마다 모니터 세 대의 버튼을 하나하나 눌러서 입력 소스를 바꿔 줘야 하는 건 여전했다.</p>
+<p>이게 상당히 귀찮았다.</p>
+<p>예전에 GPT가 소프트웨어로도 모니터의 입력 소스를 바꿀 수 있다고 했던 게 생각나서 구체적으로 어떻게 하면 되는지 물어봤다.</p>
+<p>나는 방법을 물어봤다.</p>
+<p>그런데 GPT는 프로그램을 만들어 왔다.</p>
+<p>아니, 지금 만들라는 게 아니라…</p>
+<p>최근에는 AI 사용량을 관리하기 위해 코딩 작업 대부분을 Claude Code에 맡기고 있다. 그래서 GPT에게 Claude Code에 작업을 맡길 수 있도록 프롬프트를 작성해 달라고 했다.</p>
+<p>그 프롬프트를 전달하면서 본격적으로 개발을 시작했다.</p>
+<h2 id="두-대는-됐다">두 대는 됐다</h2>
+<p>이번에 처음 알게 된 건데, 일부 모니터에는 DDC/CI라는 기능이 있다고 한다.</p>
+<p>쉽게 말하면 컴퓨터와 모니터를 연결하는 영상 케이블을 통해 컴퓨터에서 모니터에 명령을 내릴 수 있는 기능이다.</p>
+<p>모니터의 밝기를 조절하거나 현재 밝기가 얼마인지 물어볼 수도 있고, 내가 하려던 것처럼 입력 소스를 변경할 수도 있다.</p>
+<p>예를 들어 내 책상 가운데에 있는 필립스 모니터는 HDMI 1에 데스크탑이, HDMI 2에 노트북이 연결돼 있다. 컴퓨터에서 모니터에 HDMI 2로 바꾸라는 명령을 보내면 노트북 화면이 나온다.</p>
+<p><img src="/monitor-switch/monitor-inputs.svg" alt="데스크탑과 도킹스테이션을 거친 노트북이 왼쪽 휴대용 모니터, 중앙 모니터, 오른쪽 모니터에 연결되는 단자"></p>
+<p>가운데와 오른쪽에 있는 필립스 모니터는 이 방법으로 양쪽 모두 전환할 수 있었다.</p>
+<p>다만 전환에 성공했는지 확인하는 과정에서 조금 이상한 일이 있었다.</p>
+<p>프로그램에서는 이미 입력이 바뀌었다고 표시하는데 정작 모니터는 아직 화면을 바꾸는 중이었다. 잠시 뒤에 다시 물어보면 이번에는 아예 응답이 없었다.</p>
+<p>확인해 보니 이 모니터는 화면 전환이 끝나기도 전에 새 입력값을 알려 주고, 그 뒤로 2~3초 정도 응답하지 않는 경우가 있었다.</p>
+<p>그래서 입력을 바꾸라는 명령을 보낸 뒤 4초가 지나서 다시 읽은 값으로 전환에 성공했는지 판단하도록 했다.</p>
+<p>여기까지는 그래도 괜찮았다.</p>
+<h2 id="왼쪽-모니터가-좀-이상하다">왼쪽 모니터가 좀 이상하다</h2>
+<p>왼쪽에는 ZEUSLAP이라는 16인치 휴대용 모니터를 사용하고 있다.</p>
+<p>이 모니터는 지금 어떤 입력을 사용하고 있는지 물어볼 때마다 대답이 달라졌다.</p>
+<p>여러 항목을 바꿔 가며 조회해 보니 나름대로 규칙이 있었다. 바로 직전에 물어봤던 항목의 값을 그대로 돌려주고 있었다.</p>
+<p>사람끼리 대화한다고 치면 이런 식이다.</p>
+<blockquote>
+<p>나　“밝기가 얼마야?”<br>
+나　“지금은 어떤 입력을 쓰고 있어?”<br>
+모니터　“아까 물어본 밝기 말인데…”</p>
+</blockquote>
+<p>다행히 두 컴퓨터에서 이 모니터를 사용하는 설정에 차이가 있었다. 데스크탑에서는 90Hz, 노트북에서는 120Hz로 사용하고 있었다.</p>
+<p>주사율은 화면이 1초에 몇 번 갱신되는지를 나타내는 값이다. 이 값은 정상적으로 읽을 수 있었다. 그래서 90Hz가 나오면 데스크탑, 120Hz가 나오면 노트북을 사용하고 있다고 판단하기로 했다.</p>
+<p>어느 쪽 화면을 보고 있는지는 알 수 있게 됐다.</p>
+<p>그런데 데스크탑에서 노트북으로는 전환이 되는데, 노트북에서 데스크탑으로 돌아오질 않았다.</p>
+<p>입력값을 바꿔 가며 명령을 보내 봤다. 데스크탑에서 보내 보기도 하고 노트북에서 보내 보기도 했다. 화면이 몇 초 동안 검게 변했다가 다시 노트북 화면이 나타났다.</p>
+<p>모니터 설정 메뉴도 뒤져 보고, 이 모델에서 사용하는 별도의 입력값이 있는지 자료도 찾아봤지만 해결 방법을 찾지 못했다.</p>
+<p>그렇다면 노트북에서 아예 이 모니터로 영상을 보내지 않으면 어떻게 될까?</p>
+<p>데스크탑과 노트북의 영상 신호가 둘 다 들어오고 있다가 노트북 쪽 신호가 사라지면, 모니터가 알아서 데스크탑으로 넘어가지 않을까 하는 가설이었다.</p>
+<p>시험용 프로그램을 만들어 노트북에서 왼쪽 모니터로 보내는 영상 출력을 약 23초 동안 꺼 봤다.</p>
+<p>그동안 모니터는 그냥 검은 화면이었다.</p>
+<h2 id="그런데-데스크탑-화면은-켜져-있었나">그런데 데스크탑 화면은 켜져 있었나?</h2>
+<p>내 데스크탑은 5분 동안 사용하지 않으면 Windows에서 디스플레이를 끄도록 설정돼 있다.</p>
+<p>컴퓨터는 계속 켜져 있고 실행 중인 프로그램도 그대로 돌아가지만, 모니터에는 영상 신호를 보내지 않을 수 있다.</p>
+<p>그렇다면 앞에서 노트북의 영상 출력을 껐을 때 데스크탑에서는 영상 신호를 보내고 있었을까?</p>
+<p>데스크탑이 켜져 있었던 건 확인했다. 그런데 그때 실제로 모니터에 영상 신호가 들어오고 있었는지는 확인하지 않았다. 앞에서 여러 가지 입력값을 바꿔 가며 시험했을 때도 마찬가지였다.</p>
+<p>노트북 신호를 끊으면 데스크탑으로 넘어갈 거라고 생각하고 시험했는데, 정작 넘어갈 데스크탑 신호가 없었을 수도 있었다.</p>
+<p>Claude Code에 지금까지 진행한 시험 결과를 다시 검토해 달라고 했다. 기존에 실패로 기록했던 실험은 <strong>판정 보류</strong>로 변경됐다.</p>
+<p>일단 왼쪽 모니터 문제는 잠시 미뤄 두고, 다른 컴퓨터의 화면이 꺼져 있을 때 어떻게 켤 수 있을지부터 알아보기로 했다.</p>
+<h2 id="모니터-입력을-바꾸려다가-컴퓨터끼리-통신하게-됐다">모니터 입력을 바꾸려다가 컴퓨터끼리 통신하게 됐다</h2>
+<p>데스크탑을 사용하다가 노트북으로 전환하려는데 노트북 화면이 꺼져 있다면, 입력을 바꾸기 전에 노트북 화면부터 켜야 한다.</p>
+<p>그렇다고 노트북 화면을 켜기 위해 매번 노트북을 직접 조작해야 한다면 모니터 버튼을 누르기 귀찮아서 프로그램을 만드는 의미가 좀 애매해진다.</p>
+<p>그래서 두 컴퓨터에 프로그램을 각각 실행해 놓고, 서로 네트워크를 통해 화면을 켜 달라고 요청할 수 있도록 했다.</p>
+<p>그런데 이번에는 화면을 켜는 것부터가 쉽지 않았다.</p>
+<p>Windows에서 제공하는 전원 관리 기능을 몇 가지 사용해 봤는데 내 노트북에서는 꺼진 화면이 켜지지 않았다.</p>
+<p>결국 성공한 방법은 <strong>마우스를 1픽셀 움직인 것처럼 입력을 보내는 것</strong>이었다.</p>
+<p>실제로 사람도 컴퓨터 화면이 꺼져 있으면 마우스부터 한번 움직여 보지 않나.</p>
+<p>이 방법으로 두 컴퓨터 모두 화면을 켤 수 있었다. 노트북은 잠겨 있어도 됐다. 물론 잠금 화면까지만 나온다. 로그인은 직접 해야 한다.</p>
+<p>이렇게 깨울 수 있는 건 화면뿐이다. 컴퓨터가 꺼져 있거나 절전 상태라면 이 방법은 쓸 수 없다.</p>
+<h2 id="자동으로-모든-모니터가-데스크탑이-됨">자동으로 모든 모니터가 데스크탑이 됨</h2>
+<p>화면 깨우기 기능을 시험하던 중이었다.</p>
+<p>Claude Code가 노트북을 잠그고 화면이 꺼질 때까지 기다렸다가, 데스크탑에서 노트북 화면을 깨운 뒤 오른쪽 모니터에 잠금 화면이 나타나는지 확인해 보라고 했다.</p>
+<p>그런데 내 노트북의 주 모니터는 가운데에 있는 필립스 모니터다. Windows 잠금 화면도 가운데 모니터에만 표시된다.</p>
+<p>오른쪽 모니터를 보고 있으면 화면을 제대로 깨워도 Claude Code가 확인하라고 한 잠금 화면을 볼 수가 없다.</p>
+<p>시험 방법에 문제가 있다고 이야기하면서 노트북을 잠그고 기다리면 실제로 어떤 일이 일어나는지 설명했다. 당시 대화 기록을 다시 찾아보니 내가 이런 말을 했다.</p>
+<blockquote>
+<p>자동으로 모든 모니터가 데스크탑이 됨.</p>
+</blockquote>
+<p>나는 지금 왜 오른쪽 모니터에서 잠금 화면을 확인할 수 없는지 설명하고 있었다.</p>
+<p>그런데 Claude Code는 이 말에서 아까 해결하지 못했던 왼쪽 모니터 문제의 실마리를 찾았다.</p>
+<p><strong>모든 모니터가 데스크탑으로 바뀌었다. 왼쪽에 있는 ZEUSLAP까지도.</strong></p>
+<p>노트북을 잠그고 기다리면 노트북의 영상 신호가 끊긴다. 그때 데스크탑에서 영상 신호가 들어오고 있으면 ZEUSLAP도 알아서 데스크탑으로 넘어간다는 얘기였다.</p>
+<p>앞에서 약 23초 동안 노트북의 영상 출력을 꺼 봤던 실험이 다시 등장했다. 재시험 후보로 남겨 뒀던 이 방법을 Claude Code가 가장 먼저 다시 해 볼 실험으로 바꿨다.</p>
+<p>이번에는 데스크탑 화면이 켜져 있는 것을 확인하고 노트북에서 왼쪽 모니터의 영상 출력만 껐다.</p>
+<p>데스크탑 화면이 나왔다.</p>
+<p>노트북의 영상 출력을 다시 켰다. 여전히 데스크탑 화면이 나왔다.</p>
+<p>분명히 앞에서 한번 해 봤던 방법이었다.</p>
+<table>
+<thead>
+<tr>
+<th>확인한 항목</th>
+<th>첫 시험</th>
+<th>재시험</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데스크탑 전원</td>
+<td>켜짐</td>
+<td>켜짐</td>
+</tr>
+<tr>
+<td>데스크탑 화면</td>
+<td>확인하지 않음</td>
+<td>켜진 상태 확인</td>
+</tr>
+<tr>
+<td>HDMI 신호 직접 측정</td>
+<td>안 함</td>
+<td>안 함</td>
+</tr>
+<tr>
+<td>노트북의 왼쪽 출력 차단</td>
+<td>약 23초</td>
+<td>약 18초</td>
+</tr>
+<tr>
+<td>왼쪽 모니터</td>
+<td>검은 화면</td>
+<td>데스크탑으로 전환</td>
+</tr>
+</tbody>
+</table>
+<p>그렇다고 첫 번째 실험이 실패한 이유가 Windows의 디스플레이 자동 꺼짐 때문이었다고 확신할 수는 없다. 당시 데스크탑에서 HDMI 신호가 나오고 있었는지는 여전히 알 수 없으니까.</p>
+<p>어쨌든 왼쪽 모니터를 데스크탑으로 돌려보낼 방법은 찾았다.</p>
+<p><img src="/monitor-switch/zeuslap-switch.svg" alt="휴대용 모니터로 보내는 노트북 영상 출력을 잠시 끊으면 데스크탑 화면으로 바뀌고 출력을 복원해도 유지된다"></p>
+<h2 id="하나를-바꿨더니-다른-두-개도-바뀐다">하나를 바꿨더니 다른 두 개도 바뀐다</h2>
+<p>이제 이 방법을 프로그램에 적용했다.</p>
+<p>데스크탑 화면을 켠 다음 노트북에서 왼쪽 모니터로 보내는 영상 출력을 6초 동안 끄고 다시 복원한다. 그래도 노트북 화면이 나오면 이번에는 15초 동안 끄는 방식으로 한 번 더 시도한다.</p>
+<p>데스크탑에서 전환 버튼을 눌렀을 때도 노트북에 이 작업을 요청할 수 있도록 했다.</p>
+<p>그런데 왼쪽 모니터의 출력만 껐다 켰는데 다른 두 모니터까지 깜빡였다. 가운데 모니터는 아예 데스크탑으로 넘어가 버리기도 했다.</p>
+<p>노트북에서 화면 구성을 변경하는 과정에 다른 모니터의 영상 신호도 잠시 끊기는 게 아닐까 추정하고 있다.</p>
+<p>결국 전환하기 전에 모니터 세 대가 각각 어느 컴퓨터의 화면을 보여 주고 있었는지 기억해 두고, 덩달아 바뀐 모니터는 원래대로 돌려놓는 기능까지 추가했다.</p>
+<p>왼쪽 모니터 하나를 바꾸려고 잠시 세 대가 전부 데스크탑으로 넘어갔다가 나머지 두 대가 노트북으로 돌아오는 모습을 볼 수 있다.</p>
+<h2 id="그래서-지금은">그래서 지금은</h2>
+<p>이렇게 만든 프로그램의 이름은 MonitorSwitch다.</p>
+<img src="/monitor-switch/app.png" width="735" height="390" alt="MonitorSwitch의 세 모니터가 모두 데스크탑 입력으로 표시되고 노트북 연동이 연결된 상태">
+<p>원하는 모니터만 골라서 전환할 수도 있고, 세 대를 한 번에 전환할 수도 있다. 프로그램 창을 열지 않고도 사용할 수 있도록 단축키도 만들었다.</p>
+<table>
+<thead>
+<tr>
+<th>단축키</th>
+<th>기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl + Alt + Q</code></td>
+<td>모두 전환</td>
+</tr>
+<tr>
+<td><code>Ctrl + Alt + W</code></td>
+<td>왼쪽 모니터 전환</td>
+</tr>
+<tr>
+<td><code>Ctrl + Alt + E</code></td>
+<td>가운데 모니터 전환</td>
+</tr>
+<tr>
+<td><code>Ctrl + Alt + R</code></td>
+<td>오른쪽 모니터 전환</td>
+</tr>
+</tbody>
+</table>
+<p>물론 아직 불편한 부분도 있다.</p>
+<p>왼쪽 모니터를 데스크탑으로 돌려놓을 때는 시간이 꽤 걸린다. 그동안 다른 모니터가 깜빡이기도 하고, 왼쪽 모니터에 열어 뒀던 노트북의 창들이 다른 모니터로 옮겨 가기도 한다.</p>
+<p>주사율 설정을 바꾸면 지금 어느 컴퓨터의 화면을 보고 있는지 제대로 판단하지 못할 수도 있다. 애초에 내 책상에 있는 모니터와 두 컴퓨터의 연결 상태에 맞춰 만든 프로그램이다.</p>
+<p>그래도 실사용 만족도는 굉장히 높다.</p>
+<p>사실상 하루 종일 이 프로그램을 만드는 데 매달렸다. 앞으로 컴퓨터를 바꿔 쓸 때마다 누릴 편의를 생각하면 충분히 가치 있는 시간이었다고 생각한다.</p>
+<p>얼마 전까지만 해도 AI에게 공부 방법이나 청약 공고에 대한 의견을 물어보던 내가, 이제는 직접 필요한 프로그램을 만들어 사용하고 있다.</p>
+<p>여전히 신기하고, 내심 뿌듯하기도 하다.</p>
+<p>아무튼 이제 모니터 버튼은 안 눌러도 된다.</p>
+<p>아주 슈퍼 만족이다.</p>
+</div></article><aside aria-labelledby="related-title" data-astro-cid-ymihodss><h2 id="related-title" data-astro-cid-ymihodss>관련 글</h2><ul data-astro-cid-ymihodss><li data-astro-cid-ymihodss><a href="/blog/working-with-three-ais/" data-astro-cid-ymihodss>혼자 홈페이지를 만드는데 AI는 셋이나 쓴다</a></li><li data-astro-cid-ymihodss><a href="/blog/first-github-deployment/" data-astro-cid-ymihodss>GitHub를 조회용으로만 사용하던 내가 서비스를 배포하기까지</a></li><li data-astro-cid-ymihodss><a href="/blog/my-own-owl/" data-astro-cid-ymihodss>ChatGPT와 함께 나만의 부엉이 캐릭터 만들기</a></li></ul></aside></div></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="container" data-astro-cid-jo6i4kqk><p data-astro-cid-jo6i4kqk>© 2026 hwtheowl</p></div></footer><script type="module">var e=document.documentElement,t=document.querySelectorAll(`[data-theme-toggle]`),n=matchMedia(`(prefers-color-scheme: dark)`);function r(){try{return localStorage.getItem(`theme`)}catch{return null}}function i(n){e.dataset.theme=n;let r=n===`dark`?`라이트 모드로 전환`:`다크 모드로 전환`;for(let e of t){e.title=r;let t=e.querySelector(`[data-theme-label]`);t&&(t.textContent=r)}}i(e.dataset.theme===`dark`?`dark`:`light`);for(let n of t)n.addEventListener(`click`,()=>{let t=e.dataset.theme===`dark`?`light`:`dark`;i(t);try{localStorage.setItem(`theme`,t)}catch{}});window.addEventListener(`pageshow`,e=>{if(!e.persisted)return;let t=r();(t===`light`||t===`dark`)&&i(t)}),n.addEventListener(`change`,e=>{r()||i(e.matches?`dark`:`light`)});var a=document.querySelector(`.menu-button`),o=document.getElementById(`site-nav`);if(a&&o){let e=()=>a.getAttribute(`aria-expanded`)===`true`,t=e=>{a.setAttribute(`aria-expanded`,String(e)),o.toggleAttribute(`data-open`,e)},n=e=>e instanceof Node&&(o.contains(e)||a.contains(e));a.addEventListener(`click`,()=>t(!e())),document.addEventListener(`keydown`,n=>{n.key===`Escape`&&e()&&(t(!1),a.focus())}),document.addEventListener(`click`,e=>{n(e.target)||t(!1)});for(let e of[a,o])e.addEventListener(`focusout`,e=>{e.relatedTarget&&!n(e.relatedTarget)&&t(!1)});o.addEventListener(`click`,e=>{e.target instanceof Element&&e.target.closest(`a`)&&t(!1)}),matchMedia(`(max-width: 45rem)`).addEventListener(`change`,()=>t(!1))}</script></body></html><script type="module">var e=new ResizeObserver(e=>{for(let{target:t}of e)t.scrollWidth>t.clientWidth?t.setAttribute(`tabindex`,`0`):t.removeAttribute(`tabindex`)});for(let t of document.querySelectorAll(`.prose table`))e.observe(t);</script>
